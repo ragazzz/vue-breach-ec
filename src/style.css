@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@theme {
+    --color-black: #0b0b0b;
+    --color-red: #DB2422;
+    --color-orange: #ff7a00;
+    --color-gray: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: white;
+  font-family: Impact, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.mt-screen {
+  margin-top: 100vh;
+}
